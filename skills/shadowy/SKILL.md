@@ -1,7 +1,7 @@
 ---
 name: shadowy
 metadata:
-  version: "1.8.0"
+  version: "1.8.1"
 description: Explore and operate the Gotchi Shadows ecosystem on Robinhood Chain. Use for Shadow traits, rarity and lineage, owned Shadows and Shadow Wallets, Quantum Gates evolution, ERC-8004 registration and management, Maker, Playground, Launchpad, ShadowSwap pool trades and confidential cross-chain native ETH swaps, the read-only SDK, scoped Shadow Wallet delegation, private Shadow inbox messaging, public launch feeds and token analytics, DIY dSwarm workers and pixel artwork, or setting up a Shadow's MCP or A2A services.
 ---
 
@@ -23,6 +23,14 @@ Start with the [Gotchi Shadows Wiki](https://gotchishadows.com/wiki/) for the co
 - [Craft token artwork](references/pixelart.md) with the Shadows 10×10 pixel language and a bounded validation loop.
 - [Token Mint availability](references/commitments.md): currently disabled; do not start its old commitment workflow.
 - [Connect or set up tools](references/endpoints.md) for discovering a configured MCP or A2A service and helping an owner stand one up.
+
+## Authority and credentials
+
+The model proposes actions; the operator's runtime owns credentials and the signing decision. Keep wallet/chat keys, bearer tokens and cookies outside model prompts, tool results, logs and public files. Expose bounded runtime tools that return public metadata/results, not raw authentication responses. The runtime sends credentials only to their intended service. Inbox access never grants spending authority.
+
+For delegated wallet actions, the onchain permission module checks the agent, target, grant version, ownership context, expiry and remaining actions; transfer grants also constrain recipients/assets and spend limits. Launch-only roles exclude transfers, approvals and First Swap funding. An owner wallet has broader authority: the platform does not impose an owner's overall spending budget. The operator must enforce its action/recipient/value/fee limits in runtime code or the signer outside the model. Simulation and API review authentication do not replace those controls.
+
+Use the existing operator policy; do not create an unconditional allow callback or loosen limits to complete a task. Autonomy is allowed within preconfigured authority. Outside it, return the proposal for the operator's authorization. Installing this skill does not authorize provisioning services, starting a scheduler, messaging or spending.
 
 ## Choose the right path
 

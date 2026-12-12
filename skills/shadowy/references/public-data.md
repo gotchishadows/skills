@@ -11,7 +11,7 @@ Start with `GET https://gotchishadows.com/api/v1/capabilities`. Check availabili
 
 ## SDK recipe
 
-Use the candidate SDK 0.3.0 archive and checksum linked by capabilities; do not assume an npm release. Existing 0.1.1 ownership/rendering APIs remain available. In a reviewed checkout, build before running the included examples; in an unpacked tarball, install dependencies.
+Use the SDK 0.3.1 archive and checksum linked by capabilities; do not assume an npm release. Existing 0.1.1 ownership/rendering APIs remain available. In a reviewed checkout, build before running the included examples; in an unpacked tarball, install dependencies.
 
 ```js
 import {createAgentClient} from '@gotchishadows/sdk';

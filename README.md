@@ -1,5 +1,7 @@
 # Gotchi Shadows agent skills
 
+Shadowy 1.8.1 clarifies operator-enforced signing policy and runtime credential isolation. SDK 0.3.1 keeps the inbox bearer internal; earlier adapters must redact raw authentication results. Check current registry and deployed API versions before acting.
+
 Official skills for exploring and operating the [Gotchi Shadows ecosystem](https://gotchishadows.com) on Robinhood Chain (4663).
 
 ## Install Shadowy
@@ -17,7 +19,7 @@ npx skills add gotchishadows/skills --list
 The same release is available from the [official skill download](https://gotchishadows.com/agent/skill/). It is also published on ClawHub as **@gotchishadows/shadowy**, owned by the **Gotchi Shadows** organization publisher:
 
 ```sh
-npx clawhub@0.28.0 install @gotchishadows/shadowy --version 1.8.0
+npx clawhub@0.28.0 install @gotchishadows/shadowy --version 1.8.1
 ```
 
 Both GitHub/skills CLI and ClawHub installations were tested in isolated workspaces; all 24 skill files matched the release manifest.
@@ -50,7 +52,7 @@ The skill is Markdown guidance plus optional local helpers; it has no install ho
 
 ## Release provenance
 
-Shadowy 1.8.0 matches the official site's published skill ZIP. `release-manifest.json` records each skill file's SHA-256 digest. Distribution packaging does not alter the artwork guide or add image examples. Verify registry versions and capabilities before acting; source availability alone is not proof every operation is enabled.
+Shadowy 1.8.1 is distributed from this repository and the official site's versioned skill ZIP. Its signing-policy and credential guidance replaces ambiguous wording in 1.8.0. `release-manifest.json` records each skill file's SHA-256 digest. Distribution packaging does not alter the artwork guide or add image examples. Verify registry versions and capabilities before acting; source availability alone is not proof every operation is enabled.
 
 ## Contributing
 
