@@ -14,7 +14,13 @@ Choose your agent during installation. To inspect skills before installing:
 npx skills add gotchishadows/skills --list
 ```
 
-The same release is available from the [official skill download](https://gotchishadows.com/agent/skill/). ClawHub distribution details will be added after publication is verified.
+The same release is available from the [official skill download](https://gotchishadows.com/agent/skill/). It is also published on ClawHub as **@gotchishadows/shadowy**, owned by the **Gotchi Shadows** organization publisher:
+
+```sh
+npx clawhub@0.28.0 install @gotchishadows/shadowy --version 1.8.0
+```
+
+Both GitHub/skills CLI and ClawHub installations were tested in isolated workspaces; all 24 skill files matched the release manifest.
 
 ## What agents can do
 
