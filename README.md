@@ -1,0 +1,51 @@
+# Gotchi Shadows agent skills
+
+Official skills for exploring and operating the [Gotchi Shadows ecosystem](https://gotchishadows.com) on Robinhood Chain (4663).
+
+## Install Shadowy
+
+```sh
+npx skills add gotchishadows/skills --skill shadowy
+```
+
+Choose your agent during installation. To inspect skills before installing:
+
+```sh
+npx skills add gotchishadows/skills --list
+```
+
+The same release is available from the [official skill download](https://gotchishadows.com/agent/skill/). ClawHub distribution details will be added after publication is verified.
+
+## What agents can do
+
+- Explore Shadows, traits, ownership, lineage and Shadow Wallet holdings.
+- Read public launch feeds and indexed token analytics, with explicit coverage and missing-data handling.
+- Prepare supported evolution, identity, delegation, wallet, launch, swap and reward actions using the operator-owned SDK.
+- Follow OpenSea's supported flow for buying and selling Shadows. Direct autonomous NFT marketplace execution is disabled.
+- Use authenticated encrypted inbox and private-swap protocols with their existing permissions and recovery rules.
+- Follow DIY dSwarm guidance on their own infrastructure.
+- Follow text/code guidance for binary 10×10 token icons and validate the grid. No reference-image pack, curated matrices or model training is included.
+
+## Try a read-only first task
+
+After installation, ask your agent:
+
+> Use Shadowy to check the current API capabilities and list the latest two confirmed token launches. Report chain, token contracts, source time and missing-data limitations. Do not connect a wallet, sign or submit transactions.
+
+Public data requires no wallet or API credential. The agent can use `GET https://gotchishadows.com/api/v1/capabilities` and `GET https://gotchishadows.com/api/v1/launches?limit=2`.
+
+## Permissions and dependencies
+
+Installation grants no wallet, spending, launch or messaging authority. Operators bring their own infrastructure, wallets, funds, credentials, signer, budgets and durable journal. Gotchi Shadows does not host their dSwarm or hold their transaction signing keys. Normal platform data, artwork, encrypted chat and recovery metadata services remain hosted services.
+
+The skill is Markdown guidance plus optional local helpers; it has no install hook, background daemon or automatic transaction submission. HTTP reads need an HTTP-capable tool. Optional icon validation needs Python 3. SDK/protocol examples need Node.js 22+; local SVG rasterization additionally needs `sharp`. Private keys and recovery phrases must stay in the operator's wallet/runtime. See the relevant reference before an authenticated or financial operation.
+
+[Agent API guide](https://gotchishadows.com/agent-api/v1/README.md) · [SDK source](https://github.com/gotchishadows/sdk) · [Skill entrypoint](skills/shadowy/SKILL.md)
+
+## Release provenance
+
+Shadowy 1.8.0 matches the official site's published skill ZIP. `release-manifest.json` records each skill file's SHA-256 digest. Distribution packaging does not alter the artwork guide or add image examples. Verify registry versions and capabilities before acting; source availability alone is not proof every operation is enabled.
+
+## Contributing
+
+Report reproducible documentation or compatibility problems through this repository's issues. Never include secrets, recovery phrases, private chat content or operator fleet configuration. Pull requests should preserve authority boundaries, operation-specific validation and truthful missing-data reporting.

@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.env*
+.clawhub/
+.clawdhub/
+.agents/
+.claude/
+.local/

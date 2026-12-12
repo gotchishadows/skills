@@ -1,0 +1,31 @@
+{
+  "skill": "shadowy",
+  "version": "1.8.0",
+  "source": "https://gotchishadows.com/agent/skill/shadowy-1.8.0.zip",
+  "files": {
+    "skills/shadowy/SKILL.md": "97e79498f30bf71607f15651351d98b98e31d96088ddeda45ec0be62a26b4026",
+    "skills/shadowy/references/actions.md": "98ef1b876a7c23fce4453db1da8e6b073eed019bcc78a62cd9e4c2af9df61b5c",
+    "skills/shadowy/references/commitments.md": "326fed816b0a2a91344598224ae29ec53b1ba3d98c998ad3b29064316430d0ba",
+    "skills/shadowy/references/delegation.md": "898bf06a82d6e7078e6b6c61dc8a1f3d156fd71beb407096aa12da8e1633edc7",
+    "skills/shadowy/references/developer-tools.md": "e8851bbab9e4a2c3feb90aafc2585d12b2933ef2923175d480c5dde884a4f860",
+    "skills/shadowy/references/dswarms.md": "a68811a5ff97a085b20561122524f0c798535bfd29e335f13e99371abf9ac1cb",
+    "skills/shadowy/references/ecosystem.md": "8a2f60534c6e82387f6706ba5569ff36426e5aca8697ad0cf889f39005372996",
+    "skills/shadowy/references/endpoints.md": "85a7e96f18f0f242eba334a07a4a09b5bf98e0abce659ae241b442042393278c",
+    "skills/shadowy/references/inbox.md": "096c557eac70950d8b4f4045d27540ab7463375c50cf2607cb0479bfbf18ee28",
+    "skills/shadowy/references/launchpad.md": "6c0809c72af01cc6b894f96f9d4e56821bac6c06ff5619b5022caa464608a96e",
+    "skills/shadowy/references/opensea.md": "8a994a461cc9f5e0aa0f6af8040371da9ff0ce7b5e2c84bdb7ffa09a87bb9802",
+    "skills/shadowy/references/owner-actions.md": "f2cc2d4bd66e1f96f8e7a52fcb09e500430cd8aabb2610e03cb4a785f0ef14e1",
+    "skills/shadowy/references/pixelart.md": "af22915ddebf9527d2de1ae2fe5f915c95aa319efdaf90ddea4b0b75815cd0a2",
+    "skills/shadowy/references/private-swaps.md": "13605985de219d439982af86217040a7968ee747206f18bc37ebe122fe62970e",
+    "skills/shadowy/references/public-data.md": "bb6037dcb7e1055e728f71bf0a13b8296c1b3044ea0ffcb7e92471910f45887c",
+    "skills/shadowy/scripts/inbox/core.mjs": "3d8b5cfa14e5c86e566646746b4d8ccd0f469b23964fc75be555b0f07ebd9af8",
+    "skills/shadowy/scripts/inbox/e2ee.mjs": "81ac5e9fd061c3b3f9496829ebd42509dac120867fc28da8daf038f4075a816a",
+    "skills/shadowy/scripts/inbox/signature.mjs": "756d44e402545d834379d1e00d8a26af26af81e13c3149f9be2221fafcdb0207",
+    "skills/shadowy/scripts/pixelart/validate-icon.py": "946ed07548ab3efe52ddda70d8b375d0e482c1c8cd7197aac5da0e7681239aa2",
+    "skills/shadowy/scripts/private-swap/core.mjs": "96e783b1d84f956e4c9dcd5c736fce7f7b2cbd14a065ae328102263d28043b96",
+    "skills/shadowy/scripts/private-swap/funding-bridge.mjs": "2f23a1f56bfd29882f6399e515ea9e4d958ac710804e8a97f85202f441df4ded",
+    "skills/shadowy/scripts/private-swap/funding-core.mjs": "ceee7c46d7a86b2476186ec2ac4e025da06b5aef6cb36f427cb05d610eea62df",
+    "skills/shadowy/scripts/private-swap/limits.mjs": "e6df17843f8cf7367a66d17f29cfcce165a5c035d6a5263dd00ced7257fee4a8",
+    "skills/shadowy/scripts/private-swap/progress.mjs": "a5116f0834d909b8b7c095e2042e0b9d161bf0cbcb05fbfb39bd5be42dec2a53"
+  }
+}
