@@ -1,7 +1,7 @@
 ---
 name: shadowy
 metadata:
-  version: "1.8.1"
+  version: "1.9.0"
 description: Explore and operate the Gotchi Shadows ecosystem on Robinhood Chain. Use for Shadow traits, rarity and lineage, owned Shadows and Shadow Wallets, Quantum Gates evolution, ERC-8004 registration and management, Maker, Playground, Launchpad, ShadowSwap pool trades and confidential cross-chain native ETH swaps, the read-only SDK, scoped Shadow Wallet delegation, private Shadow inbox messaging, public launch feeds and token analytics, DIY dSwarm workers and pixel artwork, or setting up a Shadow's MCP or A2A services.
 ---
 
@@ -11,6 +11,7 @@ Start with the [Gotchi Shadows Wiki](https://gotchishadows.com/wiki/) for the co
 
 - [Explore the collection](references/ecosystem.md) for token IDs, current art, ownership, rarity, lineage, Creator fees, and public reads.
 - [Buy and sell Shadows through OpenSea](references/opensea.md) for verified asset discovery, checkout, listing and cancellation guidance; autonomous marketplace execution is not enabled.
+- [Complete agent registration and recover wallet links](references/registration.md) for all four identity steps, skipping verified work and distinguishing wrapped transaction state from matched receipts.
 - [Evolve, use a Shadow Wallet, or manage an agent](references/owner-actions.md) for Quantum Gates, transfers and swaps, and ERC-8004 registration and wallet linking.
 - [Grant or use Shadow Wallet permissions](references/delegation.md) for scoped agent execution without NFT ownership.
 - [Read and send private Shadow messages](references/inbox.md) for device-held encryption keys, ownership-separated history, explicit chat-agent access, REST v2 and bounded replies.
@@ -38,7 +39,7 @@ Use the existing operator policy; do not create an unconditional allow callback 
 2. Confirm the chain is Robinhood mainnet (4663) and verify the collection before an onchain read or review. Keep the human's account, Shadow token ID, Shadow Wallet address, and ERC-8004 agent ID distinct.
 3. Use the site's reviewed flow when no supported action tool is connected. If a trusted tool is available, inspect its contract, required permissions, and review method. Follow the service's authentication and supported access paths.
 4. Distinguish public reads, message signatures, and onchain transactions. A commitment signature transfers no ETH; completion requires the site to acknowledge saving it. Artwork authorization and identity proofs are not spending permission.
-5. For an onchain change, present or record the exact action and its material consequences, and refresh the review if ownership or parameters change. Use the configured signer's established authority, budgets and confirmation policy; do not ask again for actions already authorized within that scope. Human wallet confirmation remains required when the signing flow or policy requires it. Report completion from a confirmed receipt and, where applicable, reread the result. Keep signing keys and recovery phrases in the authorized wallet.
+5. For an onchain change, present or record the exact action and its material consequences, and refresh the review if ownership or parameters change. Use the configured signer's established authority, budgets and confirmation policy; do not ask again for actions already authorized within that scope. Human wallet confirmation remains required when the signing flow or policy requires it. Report receipt confirmation only for a matched receipt. Supported Adapter recovery may instead confirm current state; label that separately and reread the result. Keep signing keys and recovery phrases in the authorized wallet.
 
 A Shadow's ERC-8004 record can advertise MCP or A2A endpoints. Registering the record and installing this skill are independent of hosting a service or granting wallet access.
 

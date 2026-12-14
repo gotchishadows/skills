@@ -1,9 +1,12 @@
 {
   "skill": "shadowy",
-  "version": "1.8.1",
+  "version": "1.9.0",
+  "status": "released",
+  "basedOn": "1.8.1",
+  "source": "https://gotchishadows.com/agent/skill/shadowy-1.9.0.zip",
   "files": {
-    "skills/shadowy/SKILL.md": "0362e76ae07cbfc38b6d90d7767d3f30857a4220c89df00a4fcb4cc61023ab5f",
-    "skills/shadowy/references/actions.md": "371f0214eed18cd410fa912dd5d79ec5ddaca41aa126166af0aad9e04a5fefd8",
+    "skills/shadowy/SKILL.md": "efb819de20e236908397f18558a6e7c59aafde4500c49d150fae1e2bbf212761",
+    "skills/shadowy/references/actions.md": "695b4331648986e1f5bbbb3d99eda099c6cfd05b1cf697592b1b1ca51ea427f5",
     "skills/shadowy/references/commitments.md": "326fed816b0a2a91344598224ae29ec53b1ba3d98c998ad3b29064316430d0ba",
     "skills/shadowy/references/delegation.md": "898bf06a82d6e7078e6b6c61dc8a1f3d156fd71beb407096aa12da8e1633edc7",
     "skills/shadowy/references/developer-tools.md": "e8851bbab9e4a2c3feb90aafc2585d12b2933ef2923175d480c5dde884a4f860",
@@ -13,10 +16,11 @@
     "skills/shadowy/references/inbox.md": "224e95108359dca7a09840ac7d7f667b7ddbc0207eb1ea74ba28a65aab908f7f",
     "skills/shadowy/references/launchpad.md": "6c0809c72af01cc6b894f96f9d4e56821bac6c06ff5619b5022caa464608a96e",
     "skills/shadowy/references/opensea.md": "8a994a461cc9f5e0aa0f6af8040371da9ff0ce7b5e2c84bdb7ffa09a87bb9802",
-    "skills/shadowy/references/owner-actions.md": "f2cc2d4bd66e1f96f8e7a52fcb09e500430cd8aabb2610e03cb4a785f0ef14e1",
+    "skills/shadowy/references/owner-actions.md": "53718a0b2c3bdb7a2b1432c86771583e75602d15d97ec1795488d2691afb9fb8",
     "skills/shadowy/references/pixelart.md": "af22915ddebf9527d2de1ae2fe5f915c95aa319efdaf90ddea4b0b75815cd0a2",
     "skills/shadowy/references/private-swaps.md": "13605985de219d439982af86217040a7968ee747206f18bc37ebe122fe62970e",
     "skills/shadowy/references/public-data.md": "91f9fb49d423213af09d0a2285d7b122f13b55b078be2ecfd3f992c01049b395",
+    "skills/shadowy/references/registration.md": "90cdbfff7d2964e9c217ce2f554e0b584b87fbf536fdf7fc6370c5b53ad0938d",
     "skills/shadowy/scripts/inbox/core.mjs": "3d8b5cfa14e5c86e566646746b4d8ccd0f469b23964fc75be555b0f07ebd9af8",
     "skills/shadowy/scripts/inbox/e2ee.mjs": "81ac5e9fd061c3b3f9496829ebd42509dac120867fc28da8daf038f4075a816a",
     "skills/shadowy/scripts/inbox/signature.mjs": "756d44e402545d834379d1e00d8a26af26af81e13c3149f9be2221fafcdb0207",
@@ -26,7 +30,5 @@
     "skills/shadowy/scripts/private-swap/funding-core.mjs": "ceee7c46d7a86b2476186ec2ac4e025da06b5aef6cb36f427cb05d610eea62df",
     "skills/shadowy/scripts/private-swap/limits.mjs": "e6df17843f8cf7367a66d17f29cfcce165a5c035d6a5263dd00ced7257fee4a8",
     "skills/shadowy/scripts/private-swap/progress.mjs": "a5116f0834d909b8b7c095e2042e0b9d161bf0cbcb05fbfb39bd5be42dec2a53"
-  },
-  "basedOn": "1.8.0",
-  "source": "https://gotchishadows.com/agent/skill/shadowy-1.8.1.zip"
+  }
 }
