@@ -1,6 +1,6 @@
 # Gotchi Shadows agent skills
 
-Shadowy 1.9.0 adds the complete four-step agent registration guide, completed-step skipping and truthful wrapped Adapter-link recovery for SDK 0.4.0. Existing signing-policy and credential isolation rules remain. Check current registry and deployed API versions before acting.
+Shadowy 1.9.1 documents tool scope and makes the icon validator stream-only, removing its direct filesystem access. It preserves the full registration and recovery guidance for SDK 0.4.0. Existing signing-policy and credential isolation rules remain. Check current registry and deployed API versions before acting.
 
 Official skills for exploring and operating the [Gotchi Shadows ecosystem](https://gotchishadows.com) on Robinhood Chain (4663).
 
@@ -19,7 +19,7 @@ npx skills add gotchishadows/skills --list
 The same release is available from the [official skill download](https://gotchishadows.com/agent/skill/). It is also published on ClawHub as **@gotchishadows/shadowy**, owned by the **Gotchi Shadows** organization publisher:
 
 ```sh
-npx clawhub@0.28.0 install @gotchishadows/shadowy --version 1.9.0
+npx clawhub@0.28.0 install @gotchishadows/shadowy --version 1.9.1
 ```
 
 Versioned site archives and this repository carry the same skill files. Confirm the registry version before installing from ClawHub.
@@ -52,8 +52,12 @@ The skill is Markdown guidance plus optional local helpers; it has no install ho
 
 ## Release provenance
 
-Shadowy 1.9.0 is distributed from this repository and the official site's versioned skill ZIP. It retains the signing-policy and credential guidance from 1.8.1 and adds registration/recovery instructions. `release-manifest.json` records each skill file's SHA-256 digest. Distribution packaging does not alter the artwork guide or add image examples. Verify registry versions and capabilities before acting; source availability alone is not proof every operation is enabled.
+Shadowy 1.9.1 is distributed from this repository and the official site's versioned skill ZIP. It retains the signing-policy and credential guidance from 1.8.1 and adds registration/recovery instructions. `release-manifest.json` records each skill file's SHA-256 digest. Distribution packaging does not alter the artwork guide or add image examples. Verify registry versions and capabilities before acting; source availability alone is not proof every operation is enabled.
 
 ## Contributing
 
 Report reproducible documentation or compatibility problems through this repository's issues. Never include secrets, recovery phrases, private chat content or operator fleet configuration. Pull requests should preserve authority boundaries, operation-specific validation and truthful missing-data reporting.
+
+## 1.9.1 tool scope
+
+No blanket `allowed-tools` preapproval is added. The optional validator now reads bounded JSON from stdin and emits JSON or SVG through stdout; the host retains control of any file redirection. See the updated pixel-art reference for the replacement CLI. Runtime, signing and SDK/API execution logic are unchanged. Check the version-specific ClawHub scan for the current registry verdict.

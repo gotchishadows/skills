@@ -1,7 +1,8 @@
 ---
 name: shadowy
 metadata:
-  version: "1.9.0"
+  version: "1.9.1"
+  tool-scope: "Optional bundled helpers use caller-supplied data in memory or standard streams; no direct filesystem, network, environment or shell access."
 description: Explore and operate the Gotchi Shadows ecosystem on Robinhood Chain. Use for Shadow traits, rarity and lineage, owned Shadows and Shadow Wallets, Quantum Gates evolution, ERC-8004 registration and management, Maker, Playground, Launchpad, ShadowSwap pool trades and confidential cross-chain native ETH swaps, the read-only SDK, scoped Shadow Wallet delegation, private Shadow inbox messaging, public launch feeds and token analytics, DIY dSwarm workers and pixel artwork, or setting up a Shadow's MCP or A2A services.
 ---
 
@@ -24,6 +25,10 @@ Start with the [Gotchi Shadows Wiki](https://gotchishadows.com/wiki/) for the co
 - [Craft token artwork](references/pixelart.md) with the Shadows 10×10 pixel language and a bounded validation loop.
 - [Token Mint availability](references/commitments.md): currently disabled; do not start its old commitment workflow.
 - [Connect or set up tools](references/endpoints.md) for discovering a configured MCP or A2A service and helping an owner stand one up.
+
+## Tool scope
+
+Reading the skill and its references needs access only to the installed skill folder. Bundled protocol helpers operate on caller-supplied values; the icon validator consumes bounded JSON on standard input and returns JSON or SVG on standard output. It accepts no file paths and cannot choose or overwrite a file. The host/runtime must authorize any input file, output destination, HTTP request, signer or journal access for the chosen workflow. Keep file access within the operator-selected task workspace; credential stores and unrelated files are outside the model's scope. No tools are preapproved by this skill. Host sandbox and signing policies enforce permissions; this declaration does not replace them.
 
 ## Authority and credentials
 
